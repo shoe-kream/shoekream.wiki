@@ -1,11 +1,8 @@
 
-
 # Technology Issue
 
-[**Dto Validation 예외 처리를 AOP적으로 개선하기**](https://inkyu-yoon.github.io/docs/Language/SpringBoot/ValidationAop)
+[Technology Issue](https://github.com/shoe-kream/shoekream/wiki/Technology-Issue)
 
-[**Cache개념과 Spring에서의 Cache**](https://percyfrank.github.io/springboot/Cache01/)
+# ERD
 
-[**Cache 기능을 Redis로 구현하기까지의 과정(1)**](https://percyfrank.github.io/springboot/Cache02/)
-
-[**Cache 기능을 Redis로 구현하기까지의 과정(2) - LocalDateTime 직렬화/역직렬화 방법**](https://percyfrank.github.io/springboot/Cache03/)
+[ERD](https://github.com/shoe-kream/shoekream/wiki/ERD)
