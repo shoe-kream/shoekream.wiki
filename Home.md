@@ -2,6 +2,8 @@
 
 # Technology Issue
 
+[**Dto Validation 예외 처리를 AOP적으로 개선하기**](https://inkyu-yoon.github.io/docs/Language/SpringBoot/ValidationAop)
+
 [**Cache개념과 Spring에서의 Cache**](https://percyfrank.github.io/springboot/Cache01/)
 
 [**Cache 기능을 Redis로 구현하기까지의 과정(1)**](https://percyfrank.github.io/springboot/Cache02/)
