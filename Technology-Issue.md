@@ -9,3 +9,5 @@
 [**Cache 기능을 Redis로 구현하기까지의 과정(2) - LocalDateTime 직렬화/역직렬화 방법**](https://percyfrank.github.io/springboot/Cache03/)
 
 [**Redis로 사용자 인증 구현하기**](https://inkyu-yoon.github.io/docs/Language/SpringBoot/RedisAndAuth)
+
+[**AWS Lambda를 이용해 이미지 리사이징 적용 - 이미지 로딩 속도 최적화**](https://percyfrank.github.io/springboot/Lambda01/)
